@@ -1,0 +1,11 @@
+compression changes the representation of a message without changing the message itself.
+the encoder uses a probability model to give likely symbols shorter descriptions.
+the decoder repeats the same model updates and follows the same interval back to the original text.
+
+this example has repeated words, spaces, punctuation, and new lines.
+static arithmetic coding knows the complete symbol counts before it starts.
+dynamic arithmetic coding learns counts as each character arrives.
+predictive arithmetic coding also uses the previous character as context, so it can learn that some pairs appear together often.
+
+the goal is not to make rle handle a large alphabet in this file.
+the goal is to show that a probability model and arithmetic coder can scale beyond a binary toy example.
